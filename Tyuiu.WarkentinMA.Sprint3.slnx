@@ -19,4 +19,9 @@
     <Project Path="Tyuiu.WarkentinMA.Sprint3.Task3.V11.Test/Tyuiu.WarkentinMA.Sprint3.Task3.V11.Test.csproj" />
     <Project Path="Tyuiu.WarkentinMA.Sprint3.Task3.V11/Tyuiu.WarkentinMA.Sprint3.Task3.V11.csproj" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.WarkentinMA.Sprint3.Task4.V30.Lib/Tyuiu.WarkentinMA.Sprint3.Task4.V30.Lib.csproj" Id="a8d1547b-65c1-4f17-b197-d6395d14b19b" />
+    <Project Path="Tyuiu.WarkentinMA.Sprint3.Task4.V30.Test/Tyuiu.WarkentinMA.Sprint3.Task4.V30.Test.csproj" Id="1f3c2324-6b7d-482b-8339-51b087285c64" />
+    <Project Path="Tyuiu.WarkentinMA.Sprint3.Task4.V30/Tyuiu.WarkentinMA.Sprint3.Task4.V30.csproj" Id="43fcd55b-3d03-4e01-9c2e-4f1814c77eb8" />
+  </Folder>
 </Solution>
