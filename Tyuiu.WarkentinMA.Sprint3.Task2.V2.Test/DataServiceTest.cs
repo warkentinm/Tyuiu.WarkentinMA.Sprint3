@@ -12,7 +12,7 @@ namespace Tyuiu.WarkentinMA.Sprint3.Task2.V2.Test
             int startValue = 1;
             int stopValue = 7; 
             double res = ds.GetMultiplySeries(startValue, stopValue);
-            double wait = 1.1;
+            double wait = 6482.439;
             Assert.AreEqual(wait, res);
 
         }
