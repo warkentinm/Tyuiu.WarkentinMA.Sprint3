@@ -1,0 +1,20 @@
+﻿using Tyuiu.WarkentinMA.Sprint3.Task2.V2.Lib;
+
+namespace Tyuiu.WarkentinMA.Sprint3.Task2.V2.Test
+{
+    [TestClass]
+    public sealed class DataServiceTest
+    {
+        [TestMethod]
+        public void ValidGetMultiplySeries()
+        {
+            DataService ds = new DataService();
+            int startValue = 1;
+            int stopValue = 7; 
+            double res = ds.GetMultiplySeries(startValue, stopValue);
+            double wait = 1.1;
+            Assert.AreEqual(wait, res);
+
+        }
+    }
+}
