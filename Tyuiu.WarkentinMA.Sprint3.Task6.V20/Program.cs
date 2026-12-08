@@ -32,6 +32,7 @@ namespace Tyuiu.WarkentinMA.Sprint3.Task6.V20
             Console.WriteLine("***************************************************************************");
 
             Console.WriteLine("Количество делителей меньше 12: " + ds.GetSumTheDivisors(startValue, stopValue));
+            Console.ReadKey();
         }
     }
 }
